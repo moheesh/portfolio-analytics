@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+*.pem
+*.key
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Generated data
+data/*.csv
+data/*.json
+!data/.gitkeep
+
+# Power BI (too large for git)
+powerbi/*.pbix
+powerbi/*.pbit
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Logs
+*.log
