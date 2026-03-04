@@ -8,6 +8,8 @@ End-to-end data pipeline using **medallion architecture** (Bronze → Silver →
 
 ## Architecture
 
+![Architecture Diagram](powerbi/screenshots/architecture.png)
+
 ```
 ┌──────────────────┐       ┌─────────────────────────────────────┐
 │  Treasury.gov    │──────►│                                     │
@@ -105,6 +107,8 @@ All transforms are MERGE-based — if data hasn't changed, no writes occur.
 ---
 
 ## Dashboard
+
+![Portfolio Overview Dashboard](powerbi/screenshots/charts.png)
 
 **1 page, 4 charts, 1 account slicer:**
 
@@ -258,4 +262,4 @@ Portfolio data uses real Minnesota municipal bond issuer names, proper CUSIP for
 
 ## License
 
-MIT License
+MIT
