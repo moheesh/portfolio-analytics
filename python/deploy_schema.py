@@ -23,6 +23,7 @@ SCRIPTS = [
     ("04_stored_procedures.sql",   "Creating stored procedures"),
     ("05_functions.sql",           "Creating functions"),
     ("06_etl_framework.sql",       "Creating ETL framework"),
+    ("07_transform_procedures.sql", "Creating Silver transform procedures"),
 ]
 
 
